@@ -1,0 +1,760 @@
+21:14:01.753 detox[17928] [90mB[39m node_modules/.bin/detox test --configuration android.emu.debug --record-logs all
+  data: {
+    "id": "96818f5a-bf3c-cf32-9968-8660ef7212ad",
+    "detoxConfig": {
+      "configurationName": "android.emu.debug",
+      "apps": {
+        "default": {
+          "type": "android.apk",
+          "binaryPath": "android/app/build/outputs/apk/debug/app-debug.apk",
+          "build": "cd android && ./gradlew assembleDebug assembleAndroidTest -DtestBuildType=debug",
+          "reversePorts": [
+            8081
+          ]
+        }
+      },
+      "artifacts": {
+        "rootDir": "artifacts/android.emu.debug.2026-02-10 19-14-01Z",
+        "plugins": {
+          "log": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "screenshot": {
+            "enabled": true,
+            "shouldTakeAutomaticSnapshots": false,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "video": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "instruments": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "uiHierarchy": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          }
+        }
+      },
+      "behavior": {
+        "init": {
+          "keepLockFile": false,
+          "reinstallApp": true,
+          "exposeGlobals": true
+        },
+        "cleanup": {
+          "shutdownDevice": false
+        },
+        "launchApp": "auto"
+      },
+      "cli": {
+        "recordLogs": "all",
+        "configuration": "android.emu.debug",
+        "start": true
+      },
+      "commands": [
+        {
+          "appName": "default",
+          "build": "cd android && ./gradlew assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      ],
+      "device": {
+        "type": "android.emulator",
+        "device": {
+          "avdName": "Pixel_3a"
+        }
+      },
+      "logger": {
+        "level": "info",
+        "overrideConsole": true,
+        "options": {
+          "showLoggerName": true,
+          "showPid": true,
+          "showLevel": false,
+          "showMetadata": false,
+          "basepath": "/Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/node_modules/detox/src",
+          "prefixers": {},
+          "stringifiers": {}
+        }
+      },
+      "testRunner": {
+        "retries": 0,
+        "forwardEnv": false,
+        "detached": false,
+        "bail": false,
+        "noRetryArgs": [
+          "shard"
+        ],
+        "jest": {
+          "setupTimeout": 120000,
+          "teardownTimeout": 30000,
+          "retryAfterCircusRetries": false,
+          "reportWorkerAssign": true
+        },
+        "args": {
+          "$0": "jest",
+          "_": [],
+          "config": "e2e/jest.config.js",
+          "--": []
+        }
+      },
+      "session": {
+        "autoStart": true,
+        "debugSynchronization": 10000
+      }
+    },
+    "detoxIPCServer": "primary-17928",
+    "testResults": [],
+    "testSessionIndex": 0,
+    "workersCount": 0
+  }
+21:14:01.764 detox[17928] [90mi[39m Server path not specified, so defaulting to ipc.config.socketRoot + ipc.config.appspace + ipc.config.id /tmp/detox.primary-17928
+21:14:01.767 detox[17928] [90mi[39m starting server on  /tmp/detox.primary-17928 
+21:14:01.767 detox[17928] [90mi[39m starting TLS server false
+21:14:01.768 detox[17928] [90mi[39m starting server as Unix || Windows Socket
+21:14:01.771 detox[17928] [90mi[39m Detox server listening on localhost:58294...
+21:14:01.778 detox[17928] [90mi[39m Serialized the session state at: /private/var/folders/y9/ympj5_kx303089y0jv0snyth0000gn/T/96818f5a-bf3c-cf32-9968-8660ef7212ad.detox.json
+21:14:01.780 detox[17928] [90mB[39m jest --config e2e/jest.config.js
+21:14:01.787 detox[17928] [90mi[39m (node:17928) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+21:14:04.074 detox[17929] [90mi[39m Service path not specified, so defaulting to ipc.config.socketRoot + ipc.config.appspace + id 
+21:14:04.076 detox[17929] [90mi[39m requested connection to  primary-17928 /tmp/detox.primary-17928
+21:14:04.076 detox[17929] [90mi[39m Connecting client on Unix Socket : /tmp/detox.primary-17928
+21:14:04.078 detox[17928] [90mi[39m ## socket connection to server detected ##
+21:14:04.078 detox[17929] [90mi[39m retrying reset
+21:14:04.079 detox[17929] [90mi[39m dispatching event to  primary-17928 /tmp/detox.primary-17928  :  registerContext , { id: 'secondary-17929' }
+21:14:04.080 detox[17928] [90mi[39m received event of :  registerContext { id: 'secondary-17929' }
+21:14:04.081 detox[17928] [90mi[39m dispatching event to socket  :  registerContextDone {
+  testResults: [],
+  testSessionIndex: 0,
+  unsafe_earlyTeardown: undefined
+}
+21:14:04.081 detox[17929] [90mi[39m ## received events ##
+21:14:04.082 detox[17929] [90mi[39m detected event registerContextDone { testResults: [], testSessionIndex: 0 }
+21:14:04.262 detox[17929] [90mB[39m e2e/starter.test.js
+21:14:04.283 detox[17929] [90mB[39m set up environment
+21:14:04.285 detox[17929] [90mi[39m dispatching event to  primary-17928 /tmp/detox.primary-17928  :  registerWorker , { workerId: 'w1' }
+21:14:04.286 detox[17928] [90mi[39m received event of :  registerWorker { workerId: 'w1' }
+21:14:04.286 detox[17928] [90mi[39m dispatching event to socket  :  registerWorkerDone { workersCount: 1 }
+21:14:04.286 detox[17928] [90mi[39m broadcasting event to all known sockets listening to  /tmp/detox.primary-17928  :   sessionStateUpdate { workersCount: 1 }
+21:14:04.287 detox[17929] [90mi[39m ## received events ##
+21:14:04.287 detox[17929] [90mi[39m detected event registerWorkerDone { workersCount: 1 }
+21:14:04.287 detox[17929] [90mi[39m detected event sessionStateUpdate { workersCount: 1 }
+21:14:04.597 detox[17928] [90mB[39m connection :58294<->:58300
+21:14:04.599 detox[17929] [90mi[39m opened web socket to: ws://localhost:58294
+21:14:04.602 detox[17929] [90mi[39m send message
+  data: {"type":"login","params":{"sessionId":"b8da95ce-f637-0602-6d9b-e4c87366efd0","role":"tester"},"messageId":0}
+21:14:04.604 detox[17928] [90mi[39m get
+  data: {"type":"login","params":{"sessionId":"b8da95ce-f637-0602-6d9b-e4c87366efd0","role":"tester"},"messageId":0}
+21:14:04.604 detox[17928] [90mi[39m created session b8da95ce-f637-0602-6d9b-e4c87366efd0
+21:14:04.605 detox[17928] [90mi[39m send
+  data: {
+    "type": "loginSuccess",
+    "params": {
+      "testerConnected": true,
+      "appConnected": false
+    },
+    "messageId": 0
+  }
+21:14:04.606 detox[17928] [90mi[39m tester joined session b8da95ce-f637-0602-6d9b-e4c87366efd0
+21:14:04.607 detox[17929] [90mi[39m get message
+  data: {"type":"loginSuccess","params":{"testerConnected":true,"appConnected":false},"messageId":0}
+   
+21:14:04.668 detox[17928] [90mi[39m received event of :  allocateDevice {
+  deviceConfig: { type: 'android.emulator', device: { avdName: 'Pixel_3a' } }
+}
+21:14:04.668 detox[17929] [90mi[39m dispatching event to  primary-17928 /tmp/detox.primary-17928  :  allocateDevice , {
+  deviceConfig: { type: 'android.emulator', device: { avdName: 'Pixel_3a' } }
+}
+21:14:04.705 detox[17928] [90mB[39m init
+  args: ()
+21:14:04.711 detox[17928] [90mE[39m init
+21:14:04.711 detox[17928] [90mB[39m allocate
+  data: {
+    "type": "android.emulator",
+    "device": {
+      "avdName": "Pixel_3a"
+    }
+  }
+21:14:06.466 detox[17928] [90mi[39m Detected emulator binary version { major: 36, minor: 3, patch: 10, toString: [Function: toString] }
+21:14:06.467 detox[17928] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb"  devices
+21:14:06.747 detox[17928] [90mi[39m List of devices attached
+emulator-13060	device
+
+
+21:14:06.748 detox[17928] [90mi[39m port: 13060, host: localhost
+21:14:06.764 detox[17928] [90mi[39m Found a matching & free device emulator-13060
+21:14:06.765 detox[17928] [90mi[39m settled on emulator-13060 (Pixel_3a)
+  data: {
+    "id": "emulator-13060",
+    "adbName": "emulator-13060",
+    "name": "emulator-13060 (Pixel_3a)"
+  }
+21:14:06.765 detox[17928] [90mE[39m allocate
+21:14:06.766 detox[17928] [90mB[39m post-allocate: emulator-13060
+  data: {
+    "id": "emulator-13060",
+    "adbName": "emulator-13060",
+    "name": "emulator-13060 (Pixel_3a)"
+  }
+21:14:06.766 detox[17928] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "getprop dev.bootcomplete"
+21:14:07.073 detox[17928] [90mi[39m 1
+
+21:14:07.074 detox[17928] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "getprop ro.build.version.sdk"
+21:14:07.374 detox[17928] [90mi[39m 35
+
+21:14:07.375 detox[17928] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "settings put global animator_duration_scale 0"
+21:14:07.690 detox[17928] [90mi[39m 
+21:14:07.690 detox[17928] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "settings put global window_animation_scale 0"
+21:14:07.996 detox[17928] [90mi[39m 
+21:14:07.996 detox[17928] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "settings put global transition_animation_scale 0"
+21:14:08.303 detox[17928] [90mi[39m 
+21:14:08.303 detox[17928] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "dumpsys power | grep \"^[ ]*m[UW].*=\""
+21:14:08.743 detox[17928] [90mi[39m   mWakefulness=Awake
+  mWakefulnessChanging=false
+  mUseAutoSuspend=true
+  mWakeLockSummary=0x0
+  mWakeUpWhenPluggedOrUnpluggedConfig=false
+  mWakeUpWhenPluggedOrUnpluggedInTheaterModeConfig=false
+  mUserActivityTimeoutOverrideFromWindowManager=-1
+  mUserInactiveOverrideFromWindowManager=false
+  mUserId=0
+  mWakeLockSummary=0x0
+  mUserInteractionBackoffMillis=60000
+
+21:14:08.744 detox[17928] [90mE[39m post-allocate: emulator-13060
+21:14:08.744 detox[17928] [90mi[39m dispatching event to socket  :  allocateDeviceDone {
+  deviceCookie: {
+    id: 'emulator-13060',
+    adbName: 'emulator-13060',
+    name: 'emulator-13060 (Pixel_3a)'
+  }
+}
+21:14:08.745 detox[17929] [90mi[39m ## received events ##
+21:14:08.745 detox[17929] [90mi[39m detected event allocateDeviceDone {
+  deviceCookie: {
+    id: 'emulator-13060',
+    adbName: 'emulator-13060',
+    name: 'emulator-13060 (Pixel_3a)'
+  }
+}
+21:14:08.787 detox[17929] [90mB[39m onBootDevice
+  args: ({"deviceId":"emulator-13060"})
+21:14:08.788 detox[17929] [90mE[39m onBootDevice
+21:14:08.789 detox[17929] [90mB[39m installUtilBinaries
+  args: ()
+21:14:08.789 detox[17929] [90mE[39m installUtilBinaries
+21:14:08.790 detox[17929] [90mB[39m selectApp
+  args: ("default")
+21:14:08.793 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/build-tools/36.1.0/aapt" dump badging "/Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/android/app/build/outputs/apk/debug/app-debug.apk"
+21:14:09.100 detox[17929] [90mi[39m package: name='com.testproject' versionCode='1' versionName='1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'24'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.SYSTEM_ALERT_WINDOW'
+uses-permission: name='com.testproject.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'TestProject'
+application-label-af:'TestProject'
+application-label-am:'TestProject'
+application-label-ar:'TestProject'
+application-label-as:'TestProject'
+application-label-az:'TestProject'
+application-label-be:'TestProject'
+application-label-bg:'TestProject'
+application-label-bn:'TestProject'
+application-label-bs:'TestProject'
+application-label-ca:'TestProject'
+application-label-cs:'TestProject'
+application-label-da:'TestProject'
+application-label-de:'TestProject'
+application-label-el:'TestProject'
+application-label-en-AU:'TestProject'
+application-label-en-CA:'TestProject'
+application-label-en-GB:'TestProject'
+application-label-en-IN:'TestProject'
+application-label-en-XC:'TestProject'
+application-label-es:'TestProject'
+application-label-es-ES:'TestProject'
+application-label-es-US:'TestProject'
+application-label-et:'TestProject'
+application-label-eu:'TestProject'
+application-label-fa:'TestProject'
+application-label-fi:'TestProject'
+application-label-fr:'TestProject'
+application-label-fr-CA:'TestProject'
+application-label-gl:'TestProject'
+application-label-gu:'TestProject'
+application-label-hi:'TestProject'
+application-label-hr:'TestProject'
+application-label-hu:'TestProject'
+application-label-hy:'TestProject'
+application-label-in:'TestProject'
+application-label-is:'TestProject'
+application-label-it:'TestProject'
+application-label-iw:'TestProject'
+application-label-ja:'TestProject'
+application-label-ka:'TestProject'
+application-label-kk:'TestProject'
+application-label-km:'TestProject'
+application-label-kn:'TestProject'
+application-label-ko:'TestProject'
+application-label-ky:'TestProject'
+application-label-lo:'TestProject'
+application-label-lt:'TestProject'
+application-label-lv:'TestProject'
+application-label-mk:'TestProject'
+application-label-ml:'TestProject'
+application-label-mn:'TestProject'
+application-label-mr:'TestProject'
+application-label-ms:'TestProject'
+application-label-my:'TestProject'
+application-label-nb:'TestProject'
+application-label-ne:'TestProject'
+application-label-nl:'TestProject'
+application-label-or:'TestProject'
+application-label-pa:'TestProject'
+application-label-pl:'TestProject'
+application-label-pt:'TestProject'
+application-label-pt-BR:'TestProject'
+application-label-pt-PT:'TestProject'
+application-label-ro:'TestProject'
+application-label-ru:'TestProject'
+application-label-si:'TestProject'
+application-label-sk:'TestProject'
+application-label-sl:'TestProject'
+application-label-sq:'TestProject'
+application-label-sr:'TestProject'
+application-label-sr-Latn:'TestProject'
+application-label-sv:'TestProject'
+application-label-sw:'TestProject'
+application-label-ta:'TestProject'
+application-label-te:'TestProject'
+application-label-th:'TestProject'
+application-label-tl:'TestProject'
+application-label-tr:'TestProject'
+application-label-uk:'TestProject'
+application-label-ur:'TestProject'
+application-label-uz:'TestProject'
+application-label-vi:'TestProject'
+application-label-zh-CN:'TestProject'
+application-label-zh-HK:'TestProject'
+application-label-zh-TW:'TestProject'
+application-label-zu:'TestProject'
+application-icon-120:'res/mipmap-mdpi-v4/ic_launcher.png'
+application-icon-160:'res/mipmap-mdpi-v4/ic_launcher.png'
+application-icon-240:'res/mipmap-hdpi-v4/ic_launcher.png'
+application-icon-320:'res/mipmap-xhdpi-v4/ic_launcher.png'
+application-icon-480:'res/mipmap-xxhdpi-v4/ic_launcher.png'
+application-icon-640:'res/mipmap-xxxhdpi-v4/ic_launcher.png'
+application-icon-65534:'res/mipmap-mdpi-v4/ic_launcher.png'
+application: label='TestProject' icon='res/mipmap-mdpi-v4/ic_launcher.png'
+application-debuggable
+launchable-activity: name='com.testproject.MainActivity'  label='TestProject' icon=''
+feature-group: label=''
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+main
+other-activities
+other-receivers
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--' 'af' 'am' 'ar' 'as' 'az' 'be' 'bg' 'bn' 'bs' 'ca' 'cs' 'da' 'de' 'el' 'en-AU' 'en-CA' 'en-GB' 'en-IN' 'en-XC' 'es' 'es-ES' 'es-US' 'et' 'eu' 'fa' 'fi' 'fr' 'fr-CA' 'gl' 'gu' 'hi' 'hr' 'hu' 'hy' 'in' 'is' 'it' 'iw' 'ja' 'ka' 'kk' 'km' 'kn' 'ko' 'ky' 'lo' 'lt' 'lv' 'mk' 'ml' 'mn' 'mr' 'ms' 'my' 'nb' 'ne' 'nl' 'or' 'pa' 'pl' 'pt' 'pt-BR' 'pt-PT' 'ro' 'ru' 'si' 'sk' 'sl' 'sq' 'sr' 'sr-Latn' 'sv' 'sw' 'ta' 'te' 'th' 'tl' 'tr' 'uk' 'ur' 'uz' 'vi' 'zh-CN' 'zh-HK' 'zh-TW' 'zu'
+densities: '120' '160' '240' '320' '480' '640' '65534'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+
+21:14:09.100 detox[17929] [90mE[39m selectApp
+21:14:09.101 detox[17929] [90mB[39m uninstallApp
+  args: ()
+21:14:09.101 detox[17929] [90mB[39m onBeforeUninstallApp
+  args: ({"deviceId":"emulator-13060","bundleId":"com.testproject"})
+21:14:09.101 detox[17929] [90mE[39m onBeforeUninstallApp
+21:14:09.102 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "pm list packages com.testproject"
+21:14:09.417 detox[17929] [90mi[39m package:com.testproject
+package:com.testproject.test
+
+21:14:09.417 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 uninstall com.testproject
+21:14:09.843 detox[17929] [90mi[39m Success
+
+21:14:09.843 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "pm list packages com.testproject.test"
+21:14:10.559 detox[17929] [90mi[39m package:com.testproject.test
+
+21:14:10.560 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 uninstall com.testproject.test
+21:14:11.356 detox[17929] [90mi[39m Success
+
+21:14:11.356 detox[17929] [90mE[39m uninstallApp
+21:14:11.357 detox[17929] [90mB[39m selectApp
+  args: ("default")
+21:14:11.358 detox[17929] [90mB[39m terminateApp
+  args: ()
+21:14:11.358 detox[17929] [90mB[39m onBeforeTerminateApp
+  args: ({"deviceId":"emulator-13060","bundleId":"com.testproject"})
+21:14:11.358 detox[17929] [90mE[39m onBeforeTerminateApp
+21:14:11.359 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "am force-stop com.testproject"
+21:14:11.865 detox[17929] [90mi[39m 
+21:14:11.865 detox[17929] [90mB[39m onTerminateApp
+  args: ({"deviceId":"emulator-13060","bundleId":"com.testproject"})
+21:14:11.865 detox[17929] [90mE[39m onTerminateApp
+21:14:11.865 detox[17929] [90mE[39m terminateApp
+21:14:11.866 detox[17929] [90mE[39m selectApp
+21:14:11.866 detox[17929] [90mB[39m installApp
+  args: ()
+21:14:11.867 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/build-tools/36.1.0/aapt" dump xmlstrings "/Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/android/app/build/outputs/apk/debug/app-debug.apk" AndroidManifest.xml
+21:14:12.223 detox[17929] [90mi[39m String pool of 70 unique UTF-16 non-sorted strings, 70 entries and 0 styles using 3428 bytes:
+String #0: theme
+String #1: label
+String #2: icon
+String #3: name
+String #4: permission
+String #5: protectionLevel
+String #6: enabled
+String #7: debuggable
+String #8: exported
+String #9: authorities
+String #10: launchMode
+String #11: configChanges
+String #12: value
+String #13: minSdkVersion
+String #14: versionCode
+String #15: versionName
+String #16: windowSoftInputMode
+String #17: targetSdkVersion
+String #18: allowBackup
+String #19: supportsRtl
+String #20: extractNativeLibs
+String #21: usesCleartextTraffic
+String #22: directBootAware
+String #23: networkSecurityConfig
+String #24: roundIcon
+String #25: compileSdkVersion
+String #26: compileSdkVersionCodename
+String #27: appComponentFactory
+String #28: 1.0
+String #29: 16
+String #30: action
+String #31: activity
+String #32: android
+String #33: android.intent.action.MAIN
+String #34: android.intent.category.LAUNCHER
+String #35: android.permission.DUMP
+String #36: android.permission.INTERNET
+String #37: android.permission.SYSTEM_ALERT_WINDOW
+String #38: androidx.core.app.CoreComponentFactory
+String #39: androidx.emoji2.text.EmojiCompatInitializer
+String #40: androidx.lifecycle.ProcessLifecycleInitializer
+String #41: androidx.profileinstaller.ProfileInstallReceiver
+String #42: androidx.profileinstaller.ProfileInstallerInitializer
+String #43: androidx.profileinstaller.action.BENCHMARK_OPERATION
+String #44: androidx.profileinstaller.action.INSTALL_PROFILE
+String #45: androidx.profileinstaller.action.SAVE_PROFILE
+String #46: androidx.profileinstaller.action.SKIP_FILE
+String #47: androidx.startup
+String #48: androidx.startup.InitializationProvider
+String #49: application
+String #50: category
+String #51: com.facebook.react.devsupport.DevSettingsActivity
+String #52: com.facebook.soloader.enabled
+String #53: com.testproject
+String #54: com.testproject.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+String #55: com.testproject.MainActivity
+String #56: com.testproject.MainApplication
+String #57: com.testproject.androidx-startup
+String #58: http://schemas.android.com/apk/res/android
+String #59: intent-filter
+String #60: manifest
+String #61: meta-data
+String #62: package
+String #63: permission
+String #64: platformBuildVersionCode
+String #65: platformBuildVersionName
+String #66: provider
+String #67: receiver
+String #68: uses-permission
+String #69: uses-sdk
+
+21:14:12.223 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/build-tools/36.1.0/aapt" dump xmlstrings "/Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/android/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk" AndroidManifest.xml
+21:14:12.588 detox[17929] [90mi[39m String pool of 43 unique UTF-16 non-sorted strings, 43 entries and 0 styles using 2116 bytes:
+String #0: theme
+String #1: label
+String #2: name
+String #3: debuggable
+String #4: exported
+String #5: priority
+String #6: targetPackage
+String #7: handleProfiling
+String #8: functionalTest
+String #9: minSdkVersion
+String #10: targetSdkVersion
+String #11: extractNativeLibs
+String #12: compileSdkVersion
+String #13: compileSdkVersionCodename
+String #14: 16
+String #15: Tests for com.testproject
+String #16: activity
+String #17: android
+String #18: android.intent.category.LAUNCHER
+String #19: android.permission.REORDER_TASKS
+String #20: android.test.runner
+String #21: androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity
+String #22: androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity
+String #23: androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity
+String #24: androidx.test.orchestrator
+String #25: androidx.test.runner.AndroidJUnitRunner
+String #26: androidx.test.services
+String #27: application
+String #28: category
+String #29: com.google.android.apps.common.testing.services
+String #30: com.testproject
+String #31: com.testproject.test
+String #32: http://schemas.android.com/apk/res/android
+String #33: instrumentation
+String #34: intent-filter
+String #35: manifest
+String #36: package
+String #37: platformBuildVersionCode
+String #38: platformBuildVersionName
+String #39: queries
+String #40: uses-library
+String #41: uses-permission
+String #42: uses-sdk
+
+21:14:12.589 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "rm -fr /data/local/tmp/detox"
+21:14:12.984 detox[17929] [90mi[39m 
+21:14:12.984 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "mkdir -p /data/local/tmp/detox"
+21:14:13.321 detox[17929] [90mi[39m 
+21:14:13.322 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 push "/Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/android/app/build/outputs/apk/debug/app-debug.apk" "/data/local/tmp/detox/Application.apk"
+21:14:14.480 detox[17929] [90mi[39m /Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/android/app/build/outputs/apk/debug/app-debug.apk: 1 file pushed, 0 skipped. 178.2 MB/s (107793666 bytes in 0.577s)
+
+21:14:14.480 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "getprop ro.build.version.sdk"
+21:14:14.815 detox[17929] [90mi[39m 35
+
+21:14:14.817 detox[17929] [90mi[39m /Users/dionisque/Library/Android/sdk/platform-tools/adb -s emulator-13060 shell pm install -r -g -t /data/local/tmp/detox/Application.apk
+21:14:15.920 detox[17929] [90mi[39m Success
+
+21:14:15.929 detox[17929] [90mi[39m /Users/dionisque/Library/Android/sdk/platform-tools/adb -s emulator-13060 shell pm install -r -g -t /data/local/tmp/detox/Application.apk exited with code #0
+21:14:15.929 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 push "/Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/android/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk" "/data/local/tmp/detox/Test.apk"
+21:14:16.296 detox[17929] [90mi[39m /Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/android/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk: 1 file pushed, 0 skipped. 205.3 MB/s (5479577 bytes in 0.025s)
+
+21:14:16.298 detox[17929] [90mi[39m /Users/dionisque/Library/Android/sdk/platform-tools/adb -s emulator-13060 shell pm install -r -g -t /data/local/tmp/detox/Test.apk
+21:14:16.750 detox[17929] [90mi[39m Success
+
+21:14:16.756 detox[17929] [90mi[39m /Users/dionisque/Library/Android/sdk/platform-tools/adb -s emulator-13060 shell pm install -r -g -t /data/local/tmp/detox/Test.apk exited with code #0
+21:14:16.756 detox[17929] [90mB[39m reverseTcpPort
+  args: (8081)
+21:14:16.756 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 reverse tcp:8081 tcp:8081
+21:14:17.114 detox[17929] [90mi[39m 8081
+
+21:14:17.114 detox[17929] [90mE[39m reverseTcpPort
+21:14:17.114 detox[17929] [90mE[39m installApp
+21:14:17.115 detox[17929] [90mB[39m selectApp
+  args: ("default")
+21:14:17.115 detox[17929] [90mB[39m terminateApp
+  args: ()
+21:14:17.115 detox[17929] [90mB[39m onBeforeTerminateApp
+  args: ({"deviceId":"emulator-13060","bundleId":"com.testproject"})
+21:14:17.115 detox[17929] [90mE[39m onBeforeTerminateApp
+21:14:17.116 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "am force-stop com.testproject"
+21:14:17.515 detox[17929] [90mi[39m 
+21:14:17.516 detox[17929] [90mB[39m onTerminateApp
+  args: ({"deviceId":"emulator-13060","bundleId":"com.testproject"})
+21:14:17.516 detox[17929] [90mE[39m onTerminateApp
+21:14:17.516 detox[17929] [90mE[39m terminateApp
+21:14:17.516 detox[17929] [90mE[39m selectApp
+21:14:17.516 detox[17929] [90mE[39m set up environment
+21:14:17.797 detox[17929] [90mi[39m starter.test.js is assigned to emulator-13060 (Pixel_3a)
+21:14:17.798 detox[17929] [90mB[39m run the tests
+21:14:17.798 detox[17929] [90mB[39m onRunDescribeStart
+  args: ({"name":"ROOT_DESCRIBE_BLOCK"})
+21:14:17.799 detox[17929] [90mE[39m onRunDescribeStart
+21:14:17.800 detox[17929] [90mB[39m Example
+21:14:17.800 detox[17929] [90mB[39m onRunDescribeStart
+  args: ({"name":"Example"})
+21:14:17.800 detox[17929] [90mE[39m onRunDescribeStart
+21:14:17.801 detox[17929] [90mB[39m beforeAll
+21:14:17.807 detox[17929] [90mB[39m launchApp
+  args: ()
+21:14:17.808 detox[17929] [90mB[39m terminateApp
+  args: ("com.testproject")
+21:14:17.808 detox[17929] [90mB[39m onBeforeTerminateApp
+  args: ({"deviceId":"emulator-13060","bundleId":"com.testproject"})
+21:14:17.808 detox[17929] [90mE[39m onBeforeTerminateApp
+21:14:17.808 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "am force-stop com.testproject"
+21:14:18.134 detox[17929] [90mi[39m 
+21:14:18.134 detox[17929] [90mB[39m onTerminateApp
+  args: ({"deviceId":"emulator-13060","bundleId":"com.testproject"})
+21:14:18.135 detox[17929] [90mE[39m onTerminateApp
+21:14:18.135 detox[17929] [90mE[39m terminateApp
+21:14:18.136 detox[17929] [90mB[39m onBeforeLaunchApp
+  args: ({"deviceId":"emulator-13060","bundleId":"com.testproject","launchArgs":{"detoxServer":"ws://localhost:58294","detoxSessionId":"b8da95ce-f637-0602-6d9b-e4c87366efd0"}})
+21:14:18.136 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "date +\"%m-%d %T.000\""
+21:14:18.438 detox[17929] [90mi[39m 02-10 21:14:14.000
+
+21:14:18.438 detox[17929] [90mE[39m onBeforeLaunchApp
+21:14:18.439 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 reverse tcp:58294 tcp:58294
+21:14:18.720 detox[17929] [90mi[39m 58294
+
+21:14:18.721 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "pm list instrumentation"
+21:14:19.025 detox[17929] [90mi[39m instrumentation:com.testproject.test/androidx.test.runner.AndroidJUnitRunner (target=com.testproject)
+
+21:14:19.026 detox[17929] [90mi[39m /Users/dionisque/Library/Android/sdk/platform-tools/adb -s emulator-13060 shell am instrument -w -r -e detoxServer ws://localhost:58294 -e detoxSessionId b8da95ce-f637-0602-6d9b-e4c87366efd0 -e debug false com.testproject.test/androidx.test.runner.AndroidJUnitRunner
+21:14:19.528 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "ps | grep \"com\.testproject$\""
+21:14:21.221 detox[17929] [90mi[39m u0_a213       9081   370   16352972 152720 0                   0 R com.testproject
+
+21:14:21.221 detox[17929] [90mB[39m onLaunchApp
+  args: ({"deviceId":"emulator-13060","bundleId":"com.testproject","launchArgs":{"detoxServer":"ws://localhost:58294","detoxSessionId":"b8da95ce-f637-0602-6d9b-e4c87366efd0"},"pid":9081})
+21:14:21.222 detox[17929] [90mi[39m starting ADBLogcatRecording
+21:14:21.223 detox[17929] [90mi[39m /Users/dionisque/Library/Android/sdk/platform-tools/adb -s emulator-13060 shell "logcat -T \"02-10 21:14:14.000\" --pid=9081 -f /sdcard/21144658_0.log"
+21:14:21.223 detox[17929] [90mE[39m onLaunchApp
+21:14:21.525 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell du /sdcard/21144658_0.log
+21:14:21.830 detox[17929] [90mi[39m 4	/sdcard/21144658_0.log
+
+21:14:22.764 detox[17929] [90mi[39m INSTRUMENTATION_RESULT: stream=
+
+Time: 0
+
+OK (0 tests)
+
+
+INSTRUMENTATION_CODE: -1
+
+21:14:22.782 detox[17929] [90mi[39m /Users/dionisque/Library/Android/sdk/platform-tools/adb -s emulator-13060 shell am instrument -w -r -e detoxServer ws://localhost:58294 -e detoxSessionId b8da95ce-f637-0602-6d9b-e4c87366efd0 -e debug false com.testproject.test/androidx.test.runner.AndroidJUnitRunner exited with code #0
+21:14:22.782 detox[17929] [90mi[39m An error occurred while waiting for the app to become ready. Waiting for disconnection...
+  error: Failed to run application on the device
+  
+  HINT: Most likely, your tests have timed out and called detox.cleanup() while it was waiting for "ready" message (over WebSocket) from the instrumentation process.
+21:14:22.783 detox[17929] [90mi[39m The app disconnected.
+21:14:22.783 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 reverse --remove tcp:58294
+21:14:22.784 detox[17929] [90mE[39m launchApp
+  error: Failed to run application on the device
+  
+  HINT: Most likely, your tests have timed out and called detox.cleanup() while it was waiting for "ready" message (over WebSocket) from the instrumentation process.
+21:14:22.785 detox[17929] [90mB[39m onHookFailure
+  args: ({"error":{"name":"DetoxRuntimeError"},"hook":"beforeAll"})
+21:14:22.785 detox[17929] [90mE[39m onHookFailure
+21:14:22.785 detox[17929] [90mE[39m beforeAll
+  error: Failed to run application on the device
+  
+  HINT: Most likely, your tests have timed out and called detox.cleanup() while it was waiting for "ready" message (over WebSocket) from the instrumentation process.
+21:14:22.787 detox[17929] [90mB[39m should click on button with delay
+21:14:22.787 detox[17929] [90mi[39m Example: should click on button with delay
+21:14:22.789 detox[17929] [90mE[39m should click on button with delay
+21:14:22.790 detox[17929] [90mi[39m Example: should click on button with delay [FAIL]
+21:14:22.791 detox[17929] [90mB[39m onRunDescribeFinish
+  args: ({"name":"Example"})
+21:14:22.791 detox[17929] [90mE[39m onRunDescribeFinish
+21:14:22.792 detox[17929] [90mE[39m Example
+21:14:22.792 detox[17929] [90mB[39m onRunDescribeFinish
+  args: ({"name":"ROOT_DESCRIBE_BLOCK"})
+21:14:22.792 detox[17929] [90mE[39m onRunDescribeFinish
+21:14:22.792 detox[17929] [90mE[39m run the tests
+21:14:22.814 detox[17929] [90mB[39m tear down environment
+21:14:22.814 detox[17929] [90mB[39m onBeforeCleanup
+  args: ()
+21:14:22.817 detox[17929] [90mi[39m saving ADBLogcatRecording to: artifacts/android.emu.debug.2026-02-10 19-14-01Z/emulator-13060 2026-02-10 19-14-22Z.startup.log
+21:14:22.817 detox[17929] [90mi[39m stopping ADBLogcatRecording
+21:14:22.818 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "date +\"%m-%d %T.000\""
+21:14:23.066 detox[17929] [90mi[39m 
+21:14:23.122 detox[17929] [90mi[39m 02-10 21:14:19.000
+
+21:14:23.124 detox[17929] [90mi[39m sending SIGINT to: /Users/dionisque/Library/Android/sdk/platform-tools/adb -s emulator-13060 shell logcat -T "02-10 21:14:14.000" --pid=9081 -f /sdcard/21144658_0.log
+21:14:23.126 detox[17929] [90mi[39m /Users/dionisque/Library/Android/sdk/platform-tools/adb -s emulator-13060 shell "logcat -T \"02-10 21:14:14.000\" --pid=9081 -f /sdcard/21144658_0.log" terminated with SIGINT
+21:14:23.127 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 pull "/sdcard/21144658_0.log" "artifacts/android.emu.debug.2026-02-10 19-14-01Z/emulator-13060 2026-02-10 19-14-22Z.startup.log"
+21:14:23.417 detox[17929] [90mi[39m /sdcard/21144658_0.log: 1 file pulled, 0 skipped. 6.0 MB/s (16384 bytes in 0.003s)
+
+21:14:23.417 detox[17929] [90mi[39m "/Users/dionisque/Library/Android/sdk/platform-tools/adb" -s emulator-13060 shell "rm  \"/sdcard/21144658_0.log\""
+21:14:23.742 detox[17929] [90mi[39m 
+21:14:23.743 detox[17929] [90mi[39m saving FileArtifact to: artifacts/android.emu.debug.2026-02-10 19-14-01Z/detox_pid_17929.json.log { append: true }
+21:14:23.743 detox[17929] [90mi[39m saving FileArtifact to: artifacts/android.emu.debug.2026-02-10 19-14-01Z/detox_pid_17929.log { append: true }
+21:14:23.743 detox[17929] [90mE[39m onBeforeCleanup
+21:14:23.743 detox[17929] [90mi[39m Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+The test app might have crashed prematurely, or has had trouble setting up the connection.
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs 
+
+
+
+21:14:23.747 detox[17928] [90mi[39m tester exited session b8da95ce-f637-0602-6d9b-e4c87366efd0
+21:14:23.747 detox[17928] [90mE[39m connection :58294<->:58300
+21:14:23.747 detox[17929] [90mi[39m dispatching event to  primary-17928 /tmp/detox.primary-17928  :  deallocateDevice , {
+  deviceCookie: {
+    id: 'emulator-13060',
+    adbName: 'emulator-13060',
+    name: 'emulator-13060 (Pixel_3a)'
+  }
+}
+21:14:23.748 detox[17928] [90mi[39m received event of :  deallocateDevice {
+  deviceCookie: {
+    id: 'emulator-13060',
+    adbName: 'emulator-13060',
+    name: 'emulator-13060 (Pixel_3a)'
+  }
+}
+21:14:23.748 detox[17928] [90mB[39m free: emulator-13060
+  data: {}
+21:14:23.750 detox[17928] [90mE[39m free: emulator-13060
+21:14:23.750 detox[17928] [90mi[39m dispatching event to socket  :  deallocateDeviceDone {}
+21:14:23.750 detox[17929] [90mi[39m ## received events ##
+21:14:23.750 detox[17929] [90mi[39m detected event deallocateDeviceDone {}
+21:14:23.751 detox[17929] [90mE[39m tear down environment
+21:14:23.751 detox[17929] [90mE[39m e2e/starter.test.js
+21:14:23.758 detox[17928] [90mi[39m received event of :  reportTestResults {
+  testResults: [
+    {
+      success: false,
+      testFilePath: '/Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/e2e/starter.test.js',
+      isPermanentFailure: false
+    }
+  ]
+}
+21:14:23.758 detox[17929] [90mi[39m dispatching event to  primary-17928 /tmp/detox.primary-17928  :  reportTestResults , {
+  testResults: [
+    {
+      success: false,
+      testFilePath: '/Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/e2e/starter.test.js',
+      testExecError: undefined,
+      isPermanentFailure: false
+    }
+  ]
+}
+21:14:23.759 detox[17928] [90mi[39m dispatching event to socket  :  reportTestResultsDone {
+  testResults: [
+    {
+      success: false,
+      testFilePath: '/Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/e2e/starter.test.js',
+      isPermanentFailure: false
+    }
+  ]
+}
+21:14:23.759 detox[17928] [90mi[39m broadcasting event to all known sockets listening to  /tmp/detox.primary-17928  :   sessionStateUpdate {
+  testResults: [
+    {
+      success: false,
+      testFilePath: '/Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/e2e/starter.test.js',
+      isPermanentFailure: false
+    }
+  ]
+}
+21:14:23.759 detox[17929] [90mi[39m ## received events ##
+21:14:23.759 detox[17929] [90mi[39m detected event reportTestResultsDone {
+  testResults: [
+    {
+      success: false,
+      testFilePath: '/Users/dionisque/vs-proj/react-native-proj/test-react/TestProject/e2e/starter.test.js',
+      isPermanentFailure: false
+    }
+  ]
+}
+21:14:23.762 detox[17928] [90mi[39m socket disconnected secondary-17929
+21:14:23.762 detox[17929] [90mi[39m connection closed primary-17928 /tmp/detox.primary-17928 0 tries remaining of 0
+21:14:23.762 detox[17929] [90mi[39m secondary-17929 exceeded connection rety amount of  or stopRetrying flag set.
+21:14:23.868 detox[17928] [90mE[39m Command failed with exit code = 1:
+jest --config e2e/jest.config.js
+21:14:23.869 detox[17928] [90mB[39m cleanup
+  args: ()
+21:14:23.870 detox[17928] [90mE[39m cleanup
+21:14:23.871 detox[17928] [90mi[39m Detox server has been closed gracefully
+21:14:23.873 detox[17928] [90mE[39m node_modules/.bin/detox test --configuration android.emu.debug --record-logs all

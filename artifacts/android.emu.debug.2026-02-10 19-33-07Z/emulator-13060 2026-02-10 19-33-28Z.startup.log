@@ -1,0 +1,89 @@
+--------- beginning of main
+02-10 21:33:22.164  9738  9738 I com.testproject: Late-enabling -Xcheck:jni
+02-10 21:33:22.192  9738  9738 I com.testproject: Using CollectorTypeCMC GC.
+02-10 21:33:22.194  9738  9738 W com.testproject: Unexpected CPU variant for x86: x86_64.
+02-10 21:33:22.194  9738  9738 W com.testproject: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+02-10 21:33:22.222  9738  9738 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+--------- beginning of system
+02-10 21:33:22.299  9738  9738 W ActivityThread: Package uses different ABI(s) than its instrumentation: package[com.testproject]: x86_64, null instrumentation[com.testproject.test]: null, null
+02-10 21:33:22.309  9738  9738 W com.testproject: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]} | PCL[])
+02-10 21:33:22.315  9738  9738 W com.testproject: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2496447986])
+02-10 21:33:22.322  9738  9738 W com.testproject: ClassLoaderContext classpath size mismatch. expected=0, found=2 (PCL[] | PCL[/system/framework/android.test.runner.jar*2496447986:/system/framework/android.test.mock.jar*1452759902])
+02-10 21:33:22.324  9738  9738 W ziparchive: Unable to open '/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/base.dm': No such file or directory
+02-10 21:33:22.324  9738  9738 W ziparchive: Unable to open '/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/base.dm': No such file or directory
+02-10 21:33:22.440  9738  9738 W ziparchive: Unable to open '/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.dm': No such file or directory
+02-10 21:33:22.440  9738  9738 W ziparchive: Unable to open '/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.dm': No such file or directory
+02-10 21:33:22.580  9738  9738 D nativeloader: Configuring clns-7 for other apk /system/framework/android.test.runner.jar:/system/framework/android.test.mock.jar:/system/framework/android.test.base.jar:/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/base.apk:/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/lib/x86_64:/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/lib/x86_64:/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/base.apk!/lib/x86_64:/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.testproject
+02-10 21:33:22.605  9738  9738 V GraphicsEnvironment: Currently set values for:
+02-10 21:33:22.605  9738  9738 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+02-10 21:33:22.605  9738  9738 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+02-10 21:33:22.605  9738  9738 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+02-10 21:33:22.605  9738  9738 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+02-10 21:33:22.615  9738  9738 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+02-10 21:33:22.620  9738  9738 D nativeloader: Configuring clns-8 for other apk /system/framework/android.test.mock.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/lib/x86_64:/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/lib/x86_64, permitted_path=/data:/mnt/expand
+02-10 21:33:22.626  9738  9738 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+02-10 21:33:22.631  9738  9738 D nativeloader: Configuring clns-9 for other apk /system/framework/android.test.runner.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/lib/x86_64:/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/lib/x86_64, permitted_path=/data:/mnt/expand
+02-10 21:33:22.640  9738  9738 W com.testproject: ClassLoaderContext shared library size mismatch. Expected=2, found=3 (PCL[]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]} | PCL[]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]#PCL[/system/framework/android.test.runner.jar*2496447986]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]}};PCL[/system/framework/android.test.runner.jar*2496447986:/system/framework/android.test.mock.jar*1452759902:/system/framework/android.test.base.jar*724373495:/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/base.apk*2362072581:/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk*4272412671])
+02-10 21:33:22.645  9738  9738 W com.testproject: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2496447986]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]#PCL[/system/framework/android.test.runner.jar*2496447986]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]}};PCL[/system/framework/android.test.runner.jar*2496447986:/system/framework/android.test.mock.jar*1452759902:/system/framework/android.test.base.jar*724373495:/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/base.apk*2362072581:/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk*4272412671])
+02-10 21:33:22.651  9738  9738 W com.testproject: ClassLoaderContext classpath size mismatch. expected=0, found=2 (PCL[] | PCL[/system/framework/android.test.runner.jar*2496447986:/system/framework/android.test.mock.jar*1452759902]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]#PCL[/system/framework/android.test.runner.jar*2496447986]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]}};PCL[/system/framework/android.test.runner.jar*2496447986:/system/framework/android.test.mock.jar*1452759902:/system/framework/android.test.base.jar*724373495:/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/base.apk*2362072581:/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk*4272412671])
+02-10 21:33:22.654  9738  9738 W ziparchive: Unable to open '/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/base.dm': No such file or directory
+02-10 21:33:22.654  9738  9738 W ziparchive: Unable to open '/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/base.dm': No such file or directory
+02-10 21:33:22.772  9738  9738 W ziparchive: Unable to open '/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.dm': No such file or directory
+02-10 21:33:22.772  9738  9738 W ziparchive: Unable to open '/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.dm': No such file or directory
+02-10 21:33:22.906  9738  9738 I AndroidJUnitRunner: newApplication com.testproject.MainApplication
+02-10 21:33:22.939  9738  9738 I AndroidJUnitRunner: onCreate Bundle[mParcelledData.dataSize=240]
+02-10 21:33:22.940  9738  9738 D AndroidJUnitRunner: Use the raw file system for managing file I/O.
+02-10 21:33:23.091  9738  9738 V TestEventClient: No service name argument was given (testDiscoveryService, testRunEventService or orchestratorService)
+02-10 21:33:23.092  9738  9753 D AndroidJUnitRunner: onStart is called.
+02-10 21:33:23.095  9738  9738 W SoLoader: Initializing SoLoader: 0
+02-10 21:33:23.099  9738  9738 W SoLoader: Recording new base apk path: /data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk
+02-10 21:33:23.099  9738  9738 W SoLoader: Previously recorded 0 base apk paths.
+02-10 21:33:23.103  9738  9738 I SoLoader: Preparing SO source: DirectorySoSource[root = /vendor/lib64 flags = 2]
+02-10 21:33:23.104  9738  9738 I SoLoader: Preparing SO source: DirectorySoSource[root = /system/lib64 flags = 2]
+02-10 21:33:23.104  9738  9738 I SoLoader: Preparing SO source: DirectApkSoSource[root = [/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk!/lib/x86_64]]
+02-10 21:33:23.126  9738  9738 I SoLoader: Preparing SO source: ApplicationSoSource[DirectorySoSource[root = /data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/lib/x86_64 flags = 0]]
+02-10 21:33:23.126  9738  9738 I SoLoader: init finish: 4 SO sources prepared
+02-10 21:33:23.127  9738  9738 W SoLoader: SoLoader initialized: 8
+02-10 21:33:23.165  9738  9738 D nativeloader: Load /data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk!/lib/x86_64/libc++_shared.so using ns clns-7 from class loader (caller=/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk): ok
+02-10 21:33:23.222  9738  9738 D nativeloader: Load /data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk!/lib/x86_64/libjsi.so using ns clns-7 from class loader (caller=/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk): ok
+02-10 21:33:23.235  9738  9738 D nativeloader: Load /data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk!/lib/x86_64/libfbjni.so using ns clns-7 from class loader (caller=/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk): ok
+02-10 21:33:23.245  9738  9738 D nativeloader: Load /data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk!/lib/x86_64/libreactnative.so using ns clns-7 from class loader (caller=/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk): ok
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Entering merged library JNI_OnLoad.
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Preparing 12 pre-merged libs (including stub)
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Preparing to register libfabricjni_so.  onload_func: 0x7d9fc3dc5730
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Preparing to register libreact_devsupportjni_so.  onload_func: 0x7d9fc3fc2190
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Preparing to register libreact_featureflagsjni_so.  onload_func: 0x7d9fc3fd3910
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Preparing to register libreact_newarchdefaults_so.  onload_func: 0x7d9fc4074d20
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Preparing to register libreactnativeblob_so.  onload_func: 0x7d9fc427f2e0
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Preparing to register libreactnativejni_so.  onload_func: 0x7d9fc42bf770
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Preparing to register libreactnativejni_common_so.  onload_func: 0x7d9fc42cf5d0
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Preparing to register librninstance_so.  onload_func: 0x7d9fc430c4c0
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Preparing to register libturbomodulejsijni_so.  onload_func: 0x7d9fc446dc00
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Preparing to register libuimanagerjni_so.  onload_func: 0x7d9fc4485de0
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: Preparing to register libyoga_so.  onload_func: 0x7d9fc4494d70
+02-10 21:33:23.245  9738  9738 D jni_lib_merge: About to register 11 actual methods.
+02-10 21:33:23.272  9738  9738 D nativeloader: Load /data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk!/lib/x86_64/libreact_codegen_safeareacontext.so using ns clns-7 from class loader (caller=/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk): ok
+02-10 21:33:23.273  9738  9738 D nativeloader: Load /data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk!/lib/x86_64/libappmodules.so using ns clns-7 from class loader (caller=/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk): ok
+02-10 21:33:23.286  9738  9753 I InstrConnection: Could not send broadcast or register receiver (isolatedProcess?)
+02-10 21:33:23.292  9738  9753 D TestRequestBuilder: Using class path scanning to discover tests
+02-10 21:33:23.292  9738  9753 I TestRequestBuilder: Scanning classpath to find tests in paths [/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/base.apk]
+02-10 21:33:23.293  9738  9753 W com.testproject: Opening an oat file without a class loader. Are you using the deprecated DexFile APIs?
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: Could not load class: com.google.android.material.shadow.ShadowDrawableWrapper
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: java.lang.ClassNotFoundException: com.google.android.material.shadow.ShadowDrawableWrapper
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	at java.lang.Class.classForName(Native Method)
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	at java.lang.Class.forName(Class.java:607)
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	at androidx.test.internal.runner.ScanningTestLoader.doCreateRunner(ScanningTestLoader.java:45)
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	at androidx.test.internal.runner.TestLoader.getRunnersFor(TestLoader.java:64)
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	at androidx.test.internal.runner.TestRequestBuilder.build(TestRequestBuilder.java:842)
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	at androidx.test.runner.AndroidJUnitRunner.buildRequest(AndroidJUnitRunner.java:672)
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:453)
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2594)
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: Caused by: java.lang.ClassNotFoundException: com.google.android.material.shadow.ShadowDrawableWrapper
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	at java.lang.VMClassLoader.findLoadedClass(Native Method)
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	at java.lang.ClassLoader.findLoadedClass(ClassLoader.java:1276)
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	at java.lang.ClassLoader.loadClass(ClassLoader.java:621)
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	at java.lang.ClassLoader.loadClass(ClassLoader.java:573)
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	... 8 more
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: Caused by: java.lang.NoClassDefFoundError: Failed resolution of: Landroidx/appcompat/graphics/drawable/DrawableWrapper;
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: 	... 8 more
+02-10 21:33:24.025  9738  9753 W ScanningTestLoader: Caused by: java.lang.ClassNotFoundException: Didn't find class "androidx.appcompat.graphics.drawable.DrawableWrapper" on path: DexPathList[[zip file "/system/framework/android.test.runner.jar", zip file "/system/framework/android.test.mock.jar", zip file "/system/framework/android.test.base.jar", zip file "/data/app/~~6RvjfNDVnGs_-0VKvsmptA==/com.testproject.test-vcbJTE_5Oc7DvhZH5iurkw==/base.apk", zip file "/data/app/~~BM7UQVfwxf9qxIX-AshZ7w==/com.testproject-J0c-eGo2afVCsNgGX6xRVw==/base.apk"],nativeLibraryDirectories=[/data/app/~~
