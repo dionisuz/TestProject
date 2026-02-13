@@ -1,97 +1,183 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Detox React Native iOS & Android Tests
 
-# Getting Started
+Automated end-to-end (E2E) test suite for a React Native mobile app
+using the Detox framework --- covering iOS and Android platforms.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+Detox is a gray-box E2E testing and automation library that runs tests
+directly on mobile simulators/emulators with real device interaction,
+reducing flakiness and making tests more reliable.
 
-## Step 1: Start Metro
+------------------------------------------------------------------------
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## 📌 Features
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+-   Cross-platform E2E tests for React Native (iOS + Android)
+-   Uses Detox for reliable automation testing
+-   Jest test runner integration
+-   Sample test cases included
+-   Ready-to-run configuration for simulators and emulators
 
-```sh
-# Using npm
+------------------------------------------------------------------------
+
+## 🚀 Prerequisites
+
+Before installing or running tests, ensure your development environment
+supports both iOS and Android builds.
+
+### Requirements
+
+-   Node.js (v16+ recommended)
+-   React Native CLI
+-   Xcode + iOS Simulator (for iOS)
+-   Android Studio + Android SDK + AVD emulator (for Android)
+-   Watchman (macOS)
+-   Jest \>= v29
+
+Make sure you can build and run the app normally via:
+
+``` bash
+npm run ios
+npm run android
+```
+
+------------------------------------------------------------------------
+
+## 📦 Installation
+
+### 1. Clone the repository
+
+``` bash
+git clone https://github.com/dionisuz/detox-react-native-ios-android-tests.git
+cd detox-react-native-ios-android-tests
+```
+
+### 2. Install dependencies
+
+``` bash
+npm install
+
+### 3. Install Detox CLI (optional but recommended)
+
+``` bash
+npm install --global detox-cli
+```
+
+You can also use:
+
+``` bash
+npx detox ...
+```
+
+### 4. Install iOS dependencies (macOS only)
+
+``` bash
+cd ios
+pod install
+cd ..
+```
+
+------------------------------------------------------------------------
+
+## ⚙️ Detox Configuration
+
+The project includes a `.detoxrc.js` configuration file defining build
+and binary settings for iOS and Android.
+
+Example configuration:
+
+``` js
+apps: {
+  'ios.debug': {
+    type: 'ios.app',
+    binaryPath: 'ios/build/Build/Products/Debug-iphonesimulator/YOUR_APP.app',
+    build: 'xcodebuild ...'
+  },
+  'android.debug': {
+    type: 'android.apk',
+    binaryPath: 'android/app/build/outputs/apk/debug/app-debug.apk',
+    build: 'gradlew assembleDebug assembleAndroidTest ...'
+  }
+}
+```
+
+Adjust paths and identifiers according to your environment if needed.
+
+------------------------------------------------------------------------
+
+## 🧪 Running Tests
+
+### Start Metro Bundler
+
+``` bash
 npm start
 
-# OR using Yarn
-yarn start
+Keep this terminal window running.
+
+------------------------------------------------------------------------
+
+### 🍏 Run iOS Tests
+
+Build the app:
+
+``` bash
+npx detox build --configuration ios.sim.debug
 ```
 
-## Step 2: Build and run your app
+Run tests:
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
-```sh
-# Using npm
-npm run android
-
-# OR using Yarn
-yarn android
+``` bash
+npx detox test --configuration ios.sim.debug
 ```
 
-### iOS
+------------------------------------------------------------------------
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+### 🤖 Run Android Tests
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+Build the app:
 
-```sh
-bundle install
+``` bash
+npx detox build --configuration android.emu.debug
 ```
 
-Then, and every time you update your native dependencies, run:
+Run tests:
 
-```sh
-bundle exec pod install
+``` bash
+npx detox test --configuration android.emu.debug
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+------------------------------------------------------------------------
 
-```sh
-# Using npm
-npm run ios
+## 🧩 Helpful Tips
 
-# OR using Yarn
-yarn ios
-```
+-   Ensure the Android emulator name matches the one defined in
+    `.detoxrc.js`
+-   Use `emulator -list-avds` to check available emulators
+-   Always define `testID` attributes in React Native components for
+    stable element selection
+-   For CI integration, add Detox build and test commands to GitHub
+    Actions or other pipelines
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+------------------------------------------------------------------------
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+## 🧠 About This Project
 
-## Step 3: Modify your app
+This repository demonstrates a complete cross-platform mobile automation
+setup using Detox.\
+It showcases:
 
-Now that you have successfully run the app, let's make changes!
+-   Mobile E2E automation skills
+-   Cross-platform testing strategy
+-   React Native test architecture
+-   Practical usage of Detox with Jest
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+Ideal for demonstrating Automation QA and Mobile QA expertise in a
+professional portfolio.
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+------------------------------------------------------------------------
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+## Contact
+- Portfolio owner: Denys Konoplov (see repo for contact links)
 
-## Congratulations! :tada:
+------------------------------------------------------------------------
 
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+⭐ If you find this project useful, feel free to star the repository.
